@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# Logs
+logs/*.csv
+
+# Images
+images/*.jpg
+images/*.png
+
+# Videos
+videos/*.mp4
+videos/*.avi
+
+# YOLO Models
+models/*.pt
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
