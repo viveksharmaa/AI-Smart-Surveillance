@@ -1,0 +1,17 @@
+opencv-python
+numpy
+pandas
+ultralytics
+torch
+torchvision
+flask
+flask-pymongo
+pymongo
+face-recognition
+imutils
+matplotlib
+plotly
+bokeh
+python-dotenv
+requests
+playsound
